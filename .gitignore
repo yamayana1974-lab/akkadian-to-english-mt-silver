@@ -32,7 +32,6 @@ akkadian_segmented_full.xlsx
 *.ckpt
 byt5-*/
 lora-*/
-lora_*/
 *-merged/
 */merged/
 best_lora/
