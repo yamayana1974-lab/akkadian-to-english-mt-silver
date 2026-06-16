@@ -1,0 +1,74 @@
+# ============================================================
+# 竞赛数据及其衍生数据 — 严禁提交（受 Kaggle 规则约束，不可再分发）
+# ============================================================
+*.csv
+*.xlsx
+*.xls
+*.tsv
+deep-past-initiative-machine-translation/
+
+# 数据流程的中间/最终产物
+candidates*.csv
+extracted*.csv
+*_filtered*.csv
+all_data_deduped.csv
+train_*.csv
+cv_*.csv
+high_score_*.csv
+unseen_val*.csv
+merged_sentences.csv
+akkadian_segmented_full.xlsx
+*progress*.json
+
+# ============================================================
+# 模型权重与训练产物
+# ============================================================
+*.safetensors
+*.bin
+*.pt
+*.pth
+*.onnx
+*.onnx.data
+*.ckpt
+byt5-*/
+lora-*/
+lora_*/
+*-merged/
+*/merged/
+best_lora/
+last_lora/
+last_model/
+best_model/
+stage1_best/
+training_state.pt
+train.log
+*.log
+train_result.json
+
+# ============================================================
+# 密钥与本地配置 — 严禁提交
+# ============================================================
+.env
+*.key
+secrets*
+*api_key*
+*API_KEY*
+
+# ============================================================
+# Python
+# ============================================================
+__pycache__/
+*.py[cod]
+*.egg-info/
+.ipynb_checkpoints/
+.venv/
+venv/
+env/
+
+# ============================================================
+# 编辑器 / 系统
+# ============================================================
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

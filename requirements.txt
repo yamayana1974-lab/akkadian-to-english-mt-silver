@@ -1,0 +1,13 @@
+torch>=2.0
+transformers>=4.38
+peft>=0.7
+sacrebleu>=2.6
+optimum>=1.13
+sentencepiece
+pandas
+numpy
+tqdm
+openpyxl
+openai>=1.0
+requests
+scikit-learn
