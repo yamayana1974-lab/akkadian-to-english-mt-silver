@@ -4,7 +4,7 @@
 # 基于 triple_model.py, 改动:
 #   - 4个模型 (增加第4个 lora-mbr-v2-v2)
 #   - T4×2 双卡并行: 每轮2个模型分别在 GPU0/GPU1 同时推理
-#   - 2轮跑完4个模型, 预计 3-4h (vs P100 单卡 8h)
+#   - 2轮跑完4个模型, 预计 3-4h (vs T4 单卡 ~8h)
 #
 # 架构:
 #   Round 1: GPU0=Model-A, GPU1=Model-B  (并行)
