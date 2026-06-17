@@ -1,5 +1,7 @@
 # 🥈 Akkadian → English Translation — Silver Medal Solution (Top 4.4%)
 
+[![Smoke Check](https://github.com/yamayana1974-lab/akkadian-to-english-mt-silver/actions/workflows/smoke.yml/badge.svg)](https://github.com/yamayana1974-lab/akkadian-to-english-mt-silver/actions/workflows/smoke.yml)
+
 Kaggle Competition: [Deep Past Initiative — Machine Translation](https://www.kaggle.com/competitions/deep-past-initiative-machine-translation)
 
 Translating ancient Mesopotamian Akkadian (cuneiform transliteration) into English.
@@ -16,6 +18,22 @@ This repo contains my full silver-medal solution:
 | 2 base + 1 large ensemble | byt5-large + 34x + mbr-v2 | 36.0 | — |
 
 Metric: `geo_mean(BLEU, chrF++)`.
+
+## Interview Highlights
+
+- **Turned document-level data into sentence-level MT training data**: built a ~19k-pair
+  corpus from official documents, OARE sentence metadata, published texts, and academic
+  OCR publications using LLM-assisted segmentation, alignment, scoring, and deduplication.
+- **Matched the model choice to the linguistic domain**: used ByT5 byte-level modeling to
+  handle Akkadian transliteration diacritics and special signs without relying on subword
+  vocabulary coverage.
+- **Improved generation with objective-aligned decoding**: pooled candidates across models
+  and selected outputs with MBR scoring based on the competition metric
+  `geo_mean(sentence-BLEU, chrF++)`.
+- **Made the solution fit Kaggle constraints**: scheduled a 4-model ensemble across dual T4
+  GPUs and finished within the runtime budget (~6h actual).
+- **Packaged the release responsibly**: open-sourced code and documentation while excluding
+  Kaggle data, derived datasets, model weights, and API keys; CI smoke checks guard this.
 
 ## Overview
 

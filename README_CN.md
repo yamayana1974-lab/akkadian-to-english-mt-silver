@@ -1,5 +1,7 @@
 # 🥈 Akkadian → English Translation — 银牌方案 (Top 4.4%)
 
+[![Smoke Check](https://github.com/yamayana1974-lab/akkadian-to-english-mt-silver/actions/workflows/smoke.yml/badge.svg)](https://github.com/yamayana1974-lab/akkadian-to-english-mt-silver/actions/workflows/smoke.yml)
+
 Kaggle 竞赛: [Deep Past Initiative — Machine Translation](https://www.kaggle.com/competitions/deep-past-initiative-machine-translation)
 
 把古代两河流域阿卡德语（楔形文字转写）翻译成英文。本仓库是我的银牌方案完整代码：
@@ -15,6 +17,18 @@ English version see [README.md](README.md).
 | 2 base + 1 large 集成 | byt5-large + 34x + mbr-v2 | 36.0 | — |
 
 评估指标: `geo_mean(BLEU, chrF++)`。
+
+## 简历 / 面试亮点
+
+- **把文档级数据转成句子级机器翻译训练集**：从官方文档、OARE 句子元数据、published texts
+  和学术出版物 OCR 中构建约 19k 句对，包含 LLM 辅助切分、句子对齐、模型打分和去重。
+- **根据语言特点选择模型**：使用 ByT5 字节级建模，直接覆盖阿卡德语转写中的变音符号和特殊标记，
+  避免子词表覆盖不足的问题。
+- **用贴近比赛指标的解码策略提升生成质量**：多模型生成候选池，再用
+  `geo_mean(sentence-BLEU, chrF++)` 做 MBR 选择。
+- **在 Kaggle 资源限制内完成工程落地**：将 4 模型集成分轮调度到双 T4 GPU，实际约 6 小时完成推理。
+- **按开源边界整理发布**：只开源代码和说明，不分发 Kaggle 数据、衍生数据、模型权重或 API Key；
+  轻量 CI 会检查语法和发布包卫生。
 
 ## 方案概览
 
