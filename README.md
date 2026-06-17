@@ -118,7 +118,7 @@ export DEEPSEEK_API_KEY=sk-xxxx   # Windows: $env:DEEPSEEK_API_KEY="sk-xxxx"
 
 ## What Didn't Work
 
-- 5 模型集成: 超出 Kaggle 8h 限制
+- 5 模型集成: 超出 Kaggle 9h 限制
 - byt5-large 太慢: 时间预算内只能放 1 个
 - 增加 beam 候选数: 收益递减，且拖慢 MBR
 

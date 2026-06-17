@@ -136,7 +136,7 @@ Two public ByT5-base models (available on Kaggle):
 
 ## What Didn't Work
 
-- 5-model ensemble: exceeded the Kaggle 8h limit
+- 5-model ensemble: exceeded the Kaggle 9h limit
 - byt5-large too slow: only 1 fits within the time budget
 - More beam candidates: diminishing returns, slower MBR
 
