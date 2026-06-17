@@ -1,4 +1,4 @@
-# 🏅 Akkadian → English Translation — Silver Medal Solution (Top 4.4%)
+# 🥈 Akkadian → English Translation — Silver Medal Solution (Top 4.4%)
 
 Kaggle Competition: [Deep Past Initiative — Machine Translation](https://www.kaggle.com/competitions/deep-past-initiative-machine-translation)
 
