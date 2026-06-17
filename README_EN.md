@@ -131,7 +131,7 @@ Two public ByT5-base models (available on Kaggle):
 - **Multi-model ensemble + MBR**: clearly beats single-model beam search; MBR scoring
   directly matches the competition metric
 - **Quality-score-based data stratification**: select high-quality pairs via geo_mean
-- **Dual-GPU parallelism**: makes a 4-model ensemble feasible within the 6h limit
+- **Dual-GPU parallelism**: makes a 4-model ensemble feasible within the 9h limit (~6h actual)
 - **Aggressive postprocessing**: gap normalization, repetition removal, etc.
 
 ## What Didn't Work

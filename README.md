@@ -113,7 +113,7 @@ export DEEPSEEK_API_KEY=sk-xxxx   # Windows: $env:DEEPSEEK_API_KEY="sk-xxxx"
 - **ByT5 字节级分词**: 原生处理阿卡德语变音符号
 - **多模型集成 + MBR**: 显著优于单模型 beam search，MBR 打分直接对齐比赛指标
 - **基于质量分的数据分层**: 用 geo_mean 打分筛选高质量训练对
-- **双 GPU 并行**: 让 4 模型集成在 6h 限制内可行
+- **双 GPU 并行**: 让 4 模型集成在 9h 限制内可行（实际约 6h 跑完）
 - **激进的后处理**: gap 归一化、重复去除等
 
 ## What Didn't Work

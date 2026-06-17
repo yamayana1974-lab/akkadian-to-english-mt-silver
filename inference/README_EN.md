@@ -18,7 +18,7 @@ finishing in about 6 hours.
    pairwise with `geo_mean(sentence-BLEU, chrF++)` (= the competition metric), and
    pick the candidate with the highest average score as the final output.
 3. **Dual-T4 parallelism**: assign models across the two GPUs in rounds to fit
-   multiple models within the 6h limit.
+   multiple models within the 9h limit (~6h actual).
 
 ## 🏆 4 base ensemble (36.1, selected)
 
